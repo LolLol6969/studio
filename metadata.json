@@ -1,0 +1,6 @@
+{
+  "name": "OO Studio",
+  "description": "Menu botanico curato di hemp weed e hash artigianale firmato OO Studio, con contatto diretto via email.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
